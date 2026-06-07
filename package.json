@@ -1,0 +1,10 @@
+{
+  "name": "roombox",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes wrangler dev",
+    "deploy": "npx --yes wrangler deploy",
+    "check": "node --check src/index.js"
+  }
+}

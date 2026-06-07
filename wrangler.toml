@@ -1,0 +1,13 @@
+name = "roombox"
+main = "src/index.js"
+compatibility_date = "2026-05-07"
+workers_dev = true
+routes = [{ pattern = "roombox.ucalyptus.me", custom_domain = true }]
+
+[[durable_objects.bindings]]
+name = "ROOMBOX"
+class_name = "RoomBoxRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RoomBoxRoom"]
